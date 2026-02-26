@@ -4,6 +4,7 @@
 // Tactile feedback patterns for Newton interactions.
 
 import SwiftUI
+import UIKit
 
 /// Haptic feedback patterns for Newton.
 enum Haptics {

@@ -6,7 +6,7 @@
 import Foundation
 
 /// Convergence result from the 1==1 engine.
-struct ConvergenceResult: Codable, Sendable {
+struct ConvergenceResult: Codable, Sendable, CustomStringConvertible {
     let current: Double
     let goal: Double
     let distance: Double
@@ -21,6 +21,14 @@ struct ConvergenceResult: Codable, Sendable {
         self.converged = abs(current - goal) < 1e-10
         self.iterations = iterations
         self.pattern = pattern
+    }
+
+    var description: String {
+        if converged {
+            return "\(pattern): \(current) → \(goal) (converged in \(iterations) steps)"
+        } else {
+            return "\(pattern): \(current) (distance: \(String(format: "%.6f", distance)))"
+        }
     }
 }
 
