@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "answer": "Paris"
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo"
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra (not Sydney or Melbourne)"
+  },
+  {
+    "question": "What is the capital of Brazil?",
+    "answer": "Brasilia"
+  },
+  {
+    "question": "What is the capital of Canada?",
+    "answer": "Ottawa"
+  },
+  {
+    "question": "How many continents are there, and what are they?",
+    "answer": "Seven: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America, and South America"
+  },
+  {
+    "question": "What is the largest continent by area?",
+    "answer": "Asia, covering approximately 44.58 million square kilometers"
+  },
+  {
+    "question": "What are the five oceans of the world?",
+    "answer": "Pacific, Atlantic, Indian, Southern (Antarctic), and Arctic"
+  },
+  {
+    "question": "What is the largest ocean on Earth?",
+    "answer": "The Pacific Ocean, covering more than 155 million square kilometers"
+  },
+  {
+    "question": "What is the longest river in the world?",
+    "answer": "The Nile River, at approximately 6,650 kilometers (though some measurements place the Amazon as longer)"
+  },
+  {
+    "question": "What is the tallest mountain in the world?",
+    "answer": "Mount Everest, at 8,849 meters (29,032 feet) above sea level"
+  },
+  {
+    "question": "In which country is the Great Barrier Reef located?",
+    "answer": "Australia, off the coast of Queensland"
+  },
+  {
+    "question": "What is the smallest country in the world by area?",
+    "answer": "Vatican City, at approximately 0.44 square kilometers"
+  },
+  {
+    "question": "On which continent is the Sahara Desert located?",
+    "answer": "Africa"
+  },
+  {
+    "question": "What strait separates Europe from Africa?",
+    "answer": "The Strait of Gibraltar"
+  },
+  {
+    "question": "What is the capital of Egypt?",
+    "answer": "Cairo"
+  },
+  {
+    "question": "In which country would you find Machu Picchu?",
+    "answer": "Peru"
+  },
+  {
+    "question": "What is the largest country in the world by area?",
+    "answer": "Russia, at approximately 17.1 million square kilometers"
+  },
+  {
+    "question": "What is the deepest point in the ocean?",
+    "answer": "The Mariana Trench (Challenger Deep), at approximately 10,935 meters deep in the Pacific Ocean"
+  },
+  {
+    "question": "What is the capital of South Africa? (Name all three.)",
+    "answer": "Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial)"
+  },
+  {
+    "question": "Which river flows through the Grand Canyon?",
+    "answer": "The Colorado River"
+  },
+  {
+    "question": "What is the largest lake in Africa?",
+    "answer": "Lake Victoria"
+  },
+  {
+    "question": "What mountain range separates Europe from Asia?",
+    "answer": "The Ural Mountains"
+  },
+  {
+    "question": "What is the capital of Turkey?",
+    "answer": "Ankara (not Istanbul)"
+  },
+  {
+    "question": "Which country has the most population in the world?",
+    "answer": "India (surpassed China around 2023)"
+  }
+]

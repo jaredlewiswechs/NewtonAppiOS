@@ -1,0 +1,20 @@
+[
+  {
+    "id": "S600_01",
+    "title": "Full Analysis Pipeline",
+    "description": "Build a complete data analysis from start to finish.",
+    "difficulty": 4,
+    "code": "let analysis = load(\"economics.csv\")\n  |> filter(year > 2020)\n  |> group_by(country)\n  |> summarize(avg_gdp = mean(gdp))\n  |> sort(desc(avg_gdp))\n  |> take(10)",
+    "goal": "Find the top 10 countries by average GDP since 2020.",
+    "hints": ["Chain multiple steps together", "sort(desc()) orders high to low", "take() limits results"]
+  },
+  {
+    "id": "S600_02",
+    "title": "Goal-Driven Analysis",
+    "description": "Declare a goal and verify your results.",
+    "difficulty": 4,
+    "code": "goal: \"Find the top 10 countries by GDP\"\n  let result = load(\"economics.csv\")\n    |> filter(year > 2020)\n    |> group_by(country)\n    |> summarize(avg_gdp = mean(gdp))\n    |> sort(desc(avg_gdp))\n    |> take(10)\n  verify count(result) = 10\ndone",
+    "goal": "Write a goal-driven analysis with verification.",
+    "hints": ["goal: declares what you want to achieve", "verify checks your result", "done closes the goal block"]
+  }
+]

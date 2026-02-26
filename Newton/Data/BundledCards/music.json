@@ -1,0 +1,90 @@
+[
+  {
+    "question": "What are the seven notes in the musical scale?",
+    "answer": "A, B, C, D, E, F, G (or using solfege: Do, Re, Mi, Fa, Sol, La, Ti)"
+  },
+  {
+    "question": "What is a chord?",
+    "answer": "A group of three or more notes played simultaneously. The most basic chord is a triad, consisting of a root, a third, and a fifth."
+  },
+  {
+    "question": "What is the difference between major and minor keys?",
+    "answer": "Major keys generally sound bright and happy, built on the pattern W-W-H-W-W-W-H (whole and half steps). Minor keys sound darker or sadder, with the natural minor pattern W-H-W-W-H-W-W."
+  },
+  {
+    "question": "Who composed the 'Ninth Symphony' that includes 'Ode to Joy'?",
+    "answer": "Ludwig van Beethoven (premiered in 1824). Remarkably, he was almost completely deaf when he composed it."
+  },
+  {
+    "question": "What is tempo in music?",
+    "answer": "The speed at which a piece of music is played, measured in beats per minute (BPM). Common markings include Largo (slow), Andante (walking pace), Allegro (fast), and Presto (very fast)."
+  },
+  {
+    "question": "What is a time signature?",
+    "answer": "A notation at the beginning of a piece indicating how many beats are in each measure (top number) and which note value gets one beat (bottom number). For example, 4/4 means four quarter-note beats per measure."
+  },
+  {
+    "question": "Who is known as the 'King of Pop'?",
+    "answer": "Michael Jackson (1958-2009), known for albums like 'Thriller' (the best-selling album of all time), 'Bad,' and 'Dangerous'"
+  },
+  {
+    "question": "What is an octave?",
+    "answer": "The interval between one musical pitch and another with double or half its frequency. For example, from middle C to the next C above is one octave (spanning 8 notes in a diatonic scale)."
+  },
+  {
+    "question": "What are the four families of instruments in a symphony orchestra?",
+    "answer": "Strings (violin, viola, cello, bass), Woodwinds (flute, oboe, clarinet, bassoon), Brass (trumpet, trombone, French horn, tuba), and Percussion (timpani, snare drum, cymbals)"
+  },
+  {
+    "question": "Who composed 'The Four Seasons'?",
+    "answer": "Antonio Vivaldi (published in 1725). It is a set of four violin concertos, each depicting a season of the year."
+  },
+  {
+    "question": "What is a key signature?",
+    "answer": "A set of sharp or flat symbols placed at the beginning of a staff, indicating which notes are consistently raised or lowered throughout the piece, thereby defining the key."
+  },
+  {
+    "question": "What is syncopation?",
+    "answer": "A rhythmic technique where emphasis is placed on normally weak beats or off-beats, creating a sense of surprise or groove. It is common in jazz, funk, and ragtime."
+  },
+  {
+    "question": "Who composed 'The Magic Flute' and 'Eine kleine Nachtmusik'?",
+    "answer": "Wolfgang Amadeus Mozart (1756-1791), an Austrian composer who was a prolific and influential figure of the Classical period"
+  },
+  {
+    "question": "What is a crescendo?",
+    "answer": "A gradual increase in loudness in a piece of music. The opposite (gradually getting softer) is called a decrescendo or diminuendo."
+  },
+  {
+    "question": "What is the blues scale?",
+    "answer": "A six-note scale derived from the minor pentatonic scale with an added 'blue note' (flat fifth). In C: C, Eb, F, Gb, G, Bb. It is foundational to blues, jazz, and rock music."
+  },
+  {
+    "question": "What is a musical interval?",
+    "answer": "The distance in pitch between two notes. Examples include unison (same note), minor/major second, minor/major third, perfect fourth, perfect fifth, and octave."
+  },
+  {
+    "question": "Who is considered the 'Father of the Symphony'?",
+    "answer": "Franz Joseph Haydn (1732-1809), who composed 104 symphonies and helped establish the form and structure of the classical symphony"
+  },
+  {
+    "question": "What is a fermata?",
+    "answer": "A musical symbol (looks like a dot under a curved line) that indicates a note or rest should be held longer than its normal duration, at the performer's discretion"
+  },
+  {
+    "question": "What are dynamics in music?",
+    "answer": "Indications of the relative loudness or softness of music. Common markings include pp (very soft), p (soft), mp (moderately soft), mf (moderately loud), f (loud), and ff (very loud)."
+  },
+  {
+    "question": "What is a pentatonic scale?",
+    "answer": "A five-note musical scale. The major pentatonic (e.g., C, D, E, G, A) is common in folk and pop music worldwide. It avoids half steps, making melodies sound consonant."
+  },
+  {
+    "question": "Who composed 'Clair de Lune'?",
+    "answer": "Claude Debussy (composed 1890, published 1905). It is the third movement of his 'Suite bergamasque' and is one of the most famous piano pieces in the Impressionist style."
+  },
+  {
+    "question": "What is counterpoint in music?",
+    "answer": "A compositional technique involving two or more independent melodic lines played simultaneously. Johann Sebastian Bach was a master of counterpoint, especially in his fugues."
+  }
+]

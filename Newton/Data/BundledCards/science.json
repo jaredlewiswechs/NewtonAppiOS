@@ -1,0 +1,94 @@
+[
+  {
+    "question": "What is the chemical symbol for water?",
+    "answer": "H2O (two hydrogen atoms and one oxygen atom)"
+  },
+  {
+    "question": "What is the powerhouse of the cell?",
+    "answer": "The mitochondrion (plural: mitochondria) -- it produces ATP through cellular respiration"
+  },
+  {
+    "question": "What is Newton's First Law of Motion?",
+    "answer": "An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted upon by an external force (Law of Inertia)"
+  },
+  {
+    "question": "What is the speed of light in a vacuum?",
+    "answer": "Approximately 299,792,458 meters per second (about 3 x 10^8 m/s)"
+  },
+  {
+    "question": "What is the pH of pure water?",
+    "answer": "7 (neutral on the pH scale of 0-14)"
+  },
+  {
+    "question": "What is DNA and what does the abbreviation stand for?",
+    "answer": "Deoxyribonucleic Acid -- the molecule that carries genetic instructions for the development and functioning of living organisms"
+  },
+  {
+    "question": "What are the three states of matter?",
+    "answer": "Solid, liquid, and gas (plasma is sometimes considered a fourth state)"
+  },
+  {
+    "question": "What is the chemical formula for table salt?",
+    "answer": "NaCl (sodium chloride)"
+  },
+  {
+    "question": "What is photosynthesis?",
+    "answer": "The process by which green plants convert sunlight, carbon dioxide, and water into glucose and oxygen (6CO2 + 6H2O + light -> C6H12O6 + 6O2)"
+  },
+  {
+    "question": "What is the most abundant gas in Earth's atmosphere?",
+    "answer": "Nitrogen, making up about 78% of the atmosphere"
+  },
+  {
+    "question": "What is an atom?",
+    "answer": "The smallest unit of an element that retains the chemical properties of that element, consisting of protons, neutrons, and electrons"
+  },
+  {
+    "question": "What is Newton's Second Law of Motion?",
+    "answer": "Force equals mass times acceleration (F = ma)"
+  },
+  {
+    "question": "What is the difference between a prokaryotic and eukaryotic cell?",
+    "answer": "Prokaryotic cells lack a membrane-bound nucleus (e.g., bacteria), while eukaryotic cells have a membrane-bound nucleus (e.g., animal and plant cells)"
+  },
+  {
+    "question": "What is the periodic table?",
+    "answer": "A tabular arrangement of chemical elements ordered by atomic number, electron configuration, and recurring chemical properties"
+  },
+  {
+    "question": "What is the unit of electrical resistance?",
+    "answer": "The Ohm (symbol: Ω)"
+  },
+  {
+    "question": "What is the law of conservation of energy?",
+    "answer": "Energy cannot be created or destroyed, only transformed from one form to another"
+  },
+  {
+    "question": "What are the four nucleotide bases in DNA?",
+    "answer": "Adenine (A), Thymine (T), Guanine (G), and Cytosine (C). A pairs with T, and G pairs with C."
+  },
+  {
+    "question": "What is the atomic number of carbon?",
+    "answer": "6"
+  },
+  {
+    "question": "What is gravity?",
+    "answer": "A fundamental force of attraction between objects with mass. On Earth's surface, gravitational acceleration is approximately 9.8 m/s^2."
+  },
+  {
+    "question": "What is the difference between an acid and a base?",
+    "answer": "Acids donate hydrogen ions (H+) and have pH below 7. Bases accept hydrogen ions (or donate OH-) and have pH above 7."
+  },
+  {
+    "question": "What is the function of red blood cells?",
+    "answer": "To carry oxygen from the lungs to the body's tissues and return carbon dioxide back to the lungs, using the protein hemoglobin"
+  },
+  {
+    "question": "What is the theory of evolution by natural selection?",
+    "answer": "Proposed by Charles Darwin, it states that organisms with traits better suited to their environment are more likely to survive and reproduce, passing those traits to offspring"
+  },
+  {
+    "question": "What is an isotope?",
+    "answer": "Atoms of the same element that have the same number of protons but different numbers of neutrons"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "S400_01",
+    "title": "Hello TinyTalk",
+    "description": "Your first TinyTalk program. Learn about variables and output.",
+    "difficulty": 1,
+    "code": "let greeting = \"Hello, World!\"",
+    "goal": "Create a variable and see its value displayed.",
+    "hints": ["Use 'let' to create a variable", "String values use double quotes"]
+  },
+  {
+    "id": "S400_02",
+    "title": "Numbers and Math",
+    "description": "Work with numbers and basic arithmetic in TinyTalk.",
+    "difficulty": 1,
+    "code": "let a = 10\nlet b = 3\nlet result = a + b",
+    "goal": "Create numeric variables and compute their sum.",
+    "hints": ["Numbers don't need quotes", "Use +, -, *, / for math"]
+  },
+  {
+    "id": "S400_03",
+    "title": "Arrays",
+    "description": "Store multiple values in an array.",
+    "difficulty": 1,
+    "code": "let numbers = [1, 2, 3, 4, 5]\nlet total = sum(numbers)",
+    "goal": "Create an array and compute its sum.",
+    "hints": ["Arrays use square brackets", "sum() adds all elements"]
+  },
+  {
+    "id": "S400_04",
+    "title": "Step Chains",
+    "description": "Chain operations together with the pipe operator.",
+    "difficulty": 2,
+    "code": "let numbers = [1, 2, 3, 4, 5]\n  |> filter(x > 2)\n  |> summarize(total = sum(x))",
+    "goal": "Filter an array and compute a summary value.",
+    "hints": ["The |> operator passes data to the next step", "filter() keeps matching items"]
+  }
+]

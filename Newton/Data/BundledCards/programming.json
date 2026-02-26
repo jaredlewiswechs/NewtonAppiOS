@@ -1,0 +1,94 @@
+[
+  {
+    "question": "What is a variable in programming?",
+    "answer": "A named storage location in memory that holds a value which can be changed during program execution. Variables have a name, a type, and a value."
+  },
+  {
+    "question": "What is the difference between a compiled and an interpreted language?",
+    "answer": "A compiled language (e.g., C, Swift) is translated entirely into machine code before execution. An interpreted language (e.g., Python, JavaScript) is executed line by line by an interpreter at runtime."
+  },
+  {
+    "question": "What is an algorithm?",
+    "answer": "A step-by-step set of instructions or rules designed to solve a specific problem or perform a computation"
+  },
+  {
+    "question": "What is Big O notation?",
+    "answer": "A mathematical notation that describes the upper bound of an algorithm's time or space complexity as the input size grows. Common examples: O(1) constant, O(n) linear, O(n^2) quadratic, O(log n) logarithmic."
+  },
+  {
+    "question": "What is recursion?",
+    "answer": "A technique where a function calls itself to solve a problem by breaking it into smaller subproblems. Every recursive function needs a base case to stop the recursion."
+  },
+  {
+    "question": "What is object-oriented programming (OOP)?",
+    "answer": "A programming paradigm based on the concept of 'objects' which contain data (attributes/properties) and code (methods). Its four pillars are: encapsulation, abstraction, inheritance, and polymorphism."
+  },
+  {
+    "question": "What is the difference between a stack and a queue?",
+    "answer": "A stack is LIFO (Last In, First Out) -- the last element added is the first removed. A queue is FIFO (First In, First Out) -- the first element added is the first removed."
+  },
+  {
+    "question": "What is a REST API?",
+    "answer": "Representational State Transfer API -- an architectural style for networked applications using standard HTTP methods (GET, POST, PUT, DELETE) to perform CRUD operations on resources identified by URLs"
+  },
+  {
+    "question": "What is version control (e.g., Git)?",
+    "answer": "A system that tracks changes to files over time, allowing developers to collaborate, revert to previous versions, and maintain a history of all modifications to a codebase"
+  },
+  {
+    "question": "What is the difference between == and === in JavaScript?",
+    "answer": "== (loose equality) compares values with type coercion (e.g., '5' == 5 is true). === (strict equality) compares both value and type without coercion (e.g., '5' === 5 is false)."
+  },
+  {
+    "question": "What is a linked list?",
+    "answer": "A linear data structure where elements (nodes) are not stored contiguously in memory. Each node contains data and a reference (pointer) to the next node in the sequence."
+  },
+  {
+    "question": "What is a hash table (hash map)?",
+    "answer": "A data structure that maps keys to values using a hash function. It provides O(1) average-case time complexity for insertions, deletions, and lookups."
+  },
+  {
+    "question": "What is the difference between an array and a linked list?",
+    "answer": "Arrays store elements in contiguous memory with O(1) random access but O(n) insertion/deletion. Linked lists use non-contiguous memory with O(1) insertion/deletion at known positions but O(n) access."
+  },
+  {
+    "question": "What is a binary search tree (BST)?",
+    "answer": "A tree data structure where each node has at most two children. The left child's value is less than the parent, and the right child's value is greater. It provides O(log n) average search time."
+  },
+  {
+    "question": "What is polymorphism in OOP?",
+    "answer": "The ability of different classes to respond to the same method call in different ways. It allows objects of different types to be treated uniformly through a common interface."
+  },
+  {
+    "question": "What is a closure?",
+    "answer": "A function that captures and retains access to variables from its enclosing scope, even after the outer function has finished executing"
+  },
+  {
+    "question": "What is SQL?",
+    "answer": "Structured Query Language -- a domain-specific language used for managing and querying relational databases. Key commands include SELECT, INSERT, UPDATE, DELETE, JOIN."
+  },
+  {
+    "question": "What is the MVC design pattern?",
+    "answer": "Model-View-Controller: a software architecture pattern that separates an application into three components. Model (data/logic), View (user interface), and Controller (input handling and coordination)."
+  },
+  {
+    "question": "What is a deadlock?",
+    "answer": "A situation in concurrent programming where two or more threads are blocked forever, each waiting for the other to release a resource they need"
+  },
+  {
+    "question": "What is the difference between HTTP and HTTPS?",
+    "answer": "HTTP (HyperText Transfer Protocol) transmits data in plain text. HTTPS adds TLS/SSL encryption for secure data transfer, protecting against eavesdropping and tampering."
+  },
+  {
+    "question": "What is a design pattern?",
+    "answer": "A reusable solution to a commonly occurring problem in software design. Examples include Singleton, Observer, Factory, Strategy, and Decorator patterns."
+  },
+  {
+    "question": "What is the difference between concurrency and parallelism?",
+    "answer": "Concurrency is dealing with multiple tasks at once (they may not run simultaneously). Parallelism is executing multiple tasks at the same time on multiple processors/cores."
+  },
+  {
+    "question": "What is garbage collection?",
+    "answer": "An automatic memory management feature that reclaims memory occupied by objects that are no longer referenced or needed by a program, preventing memory leaks"
+  }
+]

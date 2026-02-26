@@ -1,0 +1,90 @@
+[
+  {
+    "question": "What is the Pythagorean theorem?",
+    "answer": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a^2 + b^2 = c^2"
+  },
+  {
+    "question": "What is the value of pi (π) to five decimal places?",
+    "answer": "3.14159 (it is an irrational number representing the ratio of a circle's circumference to its diameter)"
+  },
+  {
+    "question": "What is the quadratic formula?",
+    "answer": "x = (-b ± √(b^2 - 4ac)) / 2a, used to solve equations of the form ax^2 + bx + c = 0"
+  },
+  {
+    "question": "What is a prime number?",
+    "answer": "A natural number greater than 1 that has no positive divisors other than 1 and itself. Examples: 2, 3, 5, 7, 11, 13..."
+  },
+  {
+    "question": "What is the area of a circle?",
+    "answer": "A = πr^2, where r is the radius of the circle"
+  },
+  {
+    "question": "What is the derivative of x^n?",
+    "answer": "nx^(n-1) (the power rule in calculus)"
+  },
+  {
+    "question": "What is a factorial?",
+    "answer": "The product of all positive integers up to n, written as n!. For example, 5! = 5 × 4 × 3 × 2 × 1 = 120. By definition, 0! = 1."
+  },
+  {
+    "question": "What is the formula for the area of a triangle?",
+    "answer": "A = (1/2) × base × height"
+  },
+  {
+    "question": "What is the slope-intercept form of a linear equation?",
+    "answer": "y = mx + b, where m is the slope and b is the y-intercept"
+  },
+  {
+    "question": "What is the mean (average) of a set of numbers?",
+    "answer": "The sum of all values divided by the number of values. Mean = (Σx) / n"
+  },
+  {
+    "question": "What is the difference between a permutation and a combination?",
+    "answer": "A permutation is an arrangement where order matters (nPr = n!/(n-r)!). A combination is a selection where order does not matter (nCr = n!/((n-r)!r!))."
+  },
+  {
+    "question": "What does the integral of a function represent?",
+    "answer": "The integral represents the area under the curve of the function. The definite integral gives a numerical area value, while the indefinite integral gives a family of antiderivatives."
+  },
+  {
+    "question": "What is the Fibonacci sequence?",
+    "answer": "A sequence where each number is the sum of the two preceding numbers: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, ..."
+  },
+  {
+    "question": "What is the distance formula between two points (x1,y1) and (x2,y2)?",
+    "answer": "d = √((x2 - x1)^2 + (y2 - y1)^2)"
+  },
+  {
+    "question": "What is Euler's number (e)?",
+    "answer": "Approximately 2.71828, it is the base of natural logarithms and is defined as the limit of (1 + 1/n)^n as n approaches infinity"
+  },
+  {
+    "question": "What is the volume of a sphere?",
+    "answer": "V = (4/3)πr^3, where r is the radius"
+  },
+  {
+    "question": "What is the standard deviation?",
+    "answer": "A measure of the amount of variation in a set of values. It is the square root of the variance. A low standard deviation means values are close to the mean."
+  },
+  {
+    "question": "What is the sum of interior angles of a polygon with n sides?",
+    "answer": "(n - 2) × 180 degrees. For example, a triangle (n=3) has 180°, a quadrilateral (n=4) has 360°."
+  },
+  {
+    "question": "What is the law of cosines?",
+    "answer": "c^2 = a^2 + b^2 - 2ab·cos(C), where C is the angle opposite side c. It generalizes the Pythagorean theorem to non-right triangles."
+  },
+  {
+    "question": "What is a logarithm?",
+    "answer": "The inverse of exponentiation. log_b(x) = y means b^y = x. For example, log_10(1000) = 3 because 10^3 = 1000."
+  },
+  {
+    "question": "What is Euler's identity?",
+    "answer": "e^(iπ) + 1 = 0. It connects five fundamental mathematical constants: e, i, π, 1, and 0."
+  },
+  {
+    "question": "What is the circumference of a circle?",
+    "answer": "C = 2πr, or equivalently C = πd, where r is the radius and d is the diameter"
+  }
+]
