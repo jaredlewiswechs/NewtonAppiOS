@@ -34,8 +34,6 @@ struct PromptBuilder: Sendable {
         switch intent.source {
         case .study:
             parts.append("Help the student study effectively. If they're struggling with a concept, try explaining it differently.")
-        case .code:
-            parts.append("Help the student with their TinyTalk code. Explain concepts clearly and suggest improvements.")
         case .think:
             parts.append("Engage with the student's thinking. Ask probing questions. Connect ideas to their existing knowledge.")
         case .calculator:

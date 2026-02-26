@@ -1,7 +1,7 @@
 // Ada.swift
 // Newton
 //
-// Intent-to-transform compiler. Receives natural language or TinyTalk input,
+// Intent-to-transform compiler. Receives natural language input,
 // parses it into a structured intent, and routes to the appropriate system.
 // Ada does not execute — she translates.
 
@@ -10,7 +10,6 @@ import Foundation
 /// The route destination for a parsed intent.
 enum IntentRoute: Sendable {
     case study
-    case code
     case think
     case calculator
     case ai
@@ -26,8 +25,6 @@ struct Ada: Sendable {
         switch intent.source {
         case .study:
             return .study
-        case .code:
-            return .code
         case .think:
             return .think
         case .calculator:
@@ -61,12 +58,6 @@ struct Ada: Sendable {
         let calcPatterns = ["calculate", "compute", "solve", "what is", "evaluate", "=", "+", "-", "*", "/", "^"]
         if calcPatterns.contains(where: { lowered.contains($0) }) {
             return .calculator
-        }
-
-        // Code patterns
-        let codePatterns = ["run", "code", "tinytalk", "program", "script", "let ", "goal:", "|>"]
-        if codePatterns.contains(where: { lowered.contains($0) }) {
-            return .code
         }
 
         // Study patterns

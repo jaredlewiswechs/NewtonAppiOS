@@ -198,7 +198,7 @@ struct CalculatorView: View {
         // Log to Ledger
         let entry = LedgerEntry(
             phase: .returnComplete,
-            type: .codeResult,
+            type: .calcResult,
             intent: "calculate: \(expression)",
             data: [
                 "expression": expression,

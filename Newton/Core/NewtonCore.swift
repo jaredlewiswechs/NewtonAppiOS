@@ -26,7 +26,6 @@ final class NewtonCore {
 
     enum SurfaceType: String, CaseIterable, Sendable {
         case study
-        case code
         case think
         case worlds
     }
@@ -53,8 +52,6 @@ final class NewtonCore {
         switch route {
         case .study:
             response = await processStudyIntent(intent)
-        case .code:
-            response = processCodeIntent(intent)
         case .think:
             response = await processThinkIntent(intent)
         case .calculator:
@@ -79,13 +76,6 @@ final class NewtonCore {
         let cardList = nextCards.map { $0.question }.joined(separator: ", ")
         return NewtonResponse(
             text: "Ready to study. \(nextCards.count) cards queued: \(cardList)",
-            phase: .execute
-        )
-    }
-
-    private func processCodeIntent(_ intent: NewtonIntent) -> NewtonResponse {
-        return NewtonResponse(
-            text: "TinyTalk sandbox ready.",
             phase: .execute
         )
     }

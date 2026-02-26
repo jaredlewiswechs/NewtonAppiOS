@@ -32,7 +32,7 @@ struct KnowledgeGraph: View {
         ContentUnavailableView(
             "No Connections Yet",
             systemImage: "point.3.connected.trianglepath.dotted",
-            description: Text("As you study, write, and code, Newton builds connections between your concepts automatically.")
+            description: Text("As you study and write, Newton builds connections between your concepts automatically.")
         )
     }
 
@@ -184,7 +184,6 @@ struct KnowledgeGraph: View {
     private func colorForSurface(_ surface: String) -> Color {
         switch surface {
         case "study": return .blue
-        case "code": return .green
         case "think": return .purple
         default: return .secondary
         }
@@ -193,7 +192,6 @@ struct KnowledgeGraph: View {
     private func iconForSurface(_ surface: String) -> String {
         switch surface {
         case "study": return "book"
-        case "code": return "terminal"
         case "think": return "brain"
         default: return "circle"
         }

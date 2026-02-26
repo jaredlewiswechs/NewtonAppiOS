@@ -33,10 +33,6 @@ struct ContentView: View {
                 StudyHome()
             }
 
-            Tab("Code", systemImage: "terminal.fill", value: .code) {
-                CodeEditor()
-            }
-
             Tab("Think", systemImage: "brain", value: .think) {
                 ThinkHome()
             }

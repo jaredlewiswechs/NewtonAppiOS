@@ -63,8 +63,8 @@ struct Timeline: View {
                 FilterChip(label: "Journal", isSelected: filterType == .journalEntry) {
                     filterType = .journalEntry
                 }
-                FilterChip(label: "Code", isSelected: filterType == .codeRun) {
-                    filterType = .codeRun
+                FilterChip(label: "Calc", isSelected: filterType == .calcResult) {
+                    filterType = .calcResult
                 }
             }
             .padding(.horizontal, NewtonTheme.Spacing.md)
@@ -177,11 +177,10 @@ struct Timeline: View {
         case .cardDelete: return "trash"
         case .queryAsk: return "questionmark.bubble"
         case .queryResponse: return "text.bubble"
-        case .codeRun: return "play"
-        case .codeResult: return "terminal"
         case .learnEvent: return "brain"
         case .learnCompressed: return "arrow.down.right.and.arrow.up.left"
         case .journalEntry: return "book"
+        case .calcResult: return "function"
         case .connection: return "link"
         case .systemCompress: return "archivebox"
         case .stateSnapshot: return "camera"
@@ -194,8 +193,8 @@ struct Timeline: View {
         case .cardReview: return .green
         case .cardDelete: return .red
         case .queryAsk, .queryResponse: return .purple
-        case .codeRun, .codeResult: return .mint
         case .learnEvent, .learnCompressed: return .orange
+        case .calcResult: return .mint
         case .journalEntry: return .indigo
         case .connection: return .cyan
         case .systemCompress, .stateSnapshot: return .secondary

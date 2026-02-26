@@ -18,7 +18,6 @@ let package = Package(
             path: "Newton",
             resources: [
                 .process("Data/BundledCards"),
-                .process("Data/Curriculum"),
                 .process("Assets.xcassets")
             ]
         ),

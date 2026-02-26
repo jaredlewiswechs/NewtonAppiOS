@@ -8,7 +8,6 @@ import Foundation
 /// The source surface that originated an intent.
 enum IntentSource: String, Codable, Sendable {
     case study
-    case code
     case think
     case calculator
     case system

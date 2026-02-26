@@ -17,15 +17,6 @@ enum DefaultWorlds {
         isDefault: true
     )
 
-    static let code = World(
-        id: "world.code",
-        name: "Code",
-        description: "TinyTalk editor, transpiler, and curriculum",
-        icon: "terminal.fill",
-        surface: "code",
-        isDefault: true
-    )
-
     static let think = World(
         id: "world.think",
         name: "Think",
@@ -54,5 +45,5 @@ enum DefaultWorlds {
     )
 
     /// All default worlds.
-    static let all: [World] = [study, code, think, dictionary, thia]
+    static let all: [World] = [study, think, dictionary, thia]
 }

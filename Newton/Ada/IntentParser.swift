@@ -49,7 +49,7 @@ struct IntentParser: Sendable {
 
     private func extractSubject(from tokens: [String]) -> String? {
         let subjects = ["card", "cards", "topic", "topics", "flashcard", "flashcards",
-                        "note", "notes", "entry", "code", "graph", "journal"]
+                        "note", "notes", "entry", "graph", "journal"]
         return tokens.first { subjects.contains($0) }
     }
 
